@@ -1,0 +1,10 @@
+/.env
+components/PRIVATEKEY.py
+/.vscode
+/skate3_modified_addresses_fixed.csv
+/trick values.CT
+/trick values2.CT
+/.venv
+/__pycache__
+/addresses.CT
+/components/__pycache__

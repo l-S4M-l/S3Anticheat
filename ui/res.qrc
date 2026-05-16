@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="--">
+    <file>shadow.png</file>
+    <file>icon.png</file>
+    <file>icon white.png</file>
+  </qresource>
+</RCC>
